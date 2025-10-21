@@ -21,7 +21,7 @@ function App() {
   // Enable audio context on first user interaction
   const enableAudio = () => {
     if (!audioReady && iframeRef.current) {
-      console.log("🔊 Enabling audio context via user interaction...");
+      console.log("Enabling audio context via user interaction...");
       iframeRef.current.contentWindow.postMessage(
         { type: "enable-audio" },
         "http://localhost:8080"
@@ -83,13 +83,13 @@ function App() {
 
       // Send AI response to HeadTTS avatar for speech synthesis
       console.log(
-        "🤖 AI Response received:",
+        "AI Response received:",
         aiResponse.substring(0, 100) + (aiResponse.length > 100 ? "..." : "")
       );
-      console.log("🎤 Sending to avatar...");
+      console.log("Sending to avatar...");
       headTTSBridge.speak(aiResponse);
     } catch (error) {
-      console.error("❌ Error:", error);
+      console.error("Error:", error);
       setMessages((prev) => {
         const filtered = prev.filter((msg) => !msg.isTyping);
         return [
@@ -136,7 +136,7 @@ function App() {
                     headTTSBridge.setIframe(iframeRef.current);
                     // Trigger audio enable after a short delay
                     setTimeout(() => {
-                      console.log("🔊 Auto-triggering audio enable...");
+                      console.log("Auto-triggering audio enable...");
                       iframeRef.current.contentWindow.postMessage(
                         { type: "enable-audio" },
                         "http://localhost:8080"

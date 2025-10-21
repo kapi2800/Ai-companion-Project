@@ -2,7 +2,7 @@
 
 A React-based AI companion that combines **Gemini AI** chat with **HeadTTS** lip-sync technology for realistic 3D avatar speech.
 
-## 🎯 Features
+## Features
 
 - **AI Chat**: Powered by Gemini API for natural conversations
 - **3D Avatar**: TalkingHead library with Ready Player Me avatars
@@ -10,7 +10,7 @@ A React-based AI companion that combines **Gemini AI** chat with **HeadTTS** lip
 - **Real-time Speech**: Browser-based TTS with WebGPU/WASM acceleration
 - **Clean UI**: Chat overlay on top of 3D avatar background
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 companion-headtts/
@@ -36,7 +36,7 @@ companion-headtts/
 └── package.json
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Install Dependencies
 
@@ -61,7 +61,7 @@ For server-side TTS (if not using browser WebGPU/WASM):
 npm run headtts-server
 ```
 
-## 🛠️ How It Works
+## How It Works
 
 ### Architecture
 
@@ -132,7 +132,7 @@ await ttsService.speak(response)
   - Avatar mouth syncs to visemes in real-time
 ```
 
-## 🎨 Customization
+## Customization
 
 ### Change Avatar
 
@@ -173,7 +173,7 @@ Edit `headtts-node.json`:
 }
 ```
 
-## 📦 Dependencies
+## Dependencies
 
 - **React 18** - UI framework
 - **Vite** - Build tool
@@ -183,7 +183,7 @@ Edit `headtts-node.json`:
 - **onnxruntime-web** - Model inference
 - **Gemini API** - AI chat backend
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Avatar not loading
 
@@ -209,11 +209,11 @@ Edit `headtts-node.json`:
 - Check network tab for failed requests
 - Ensure CORS is enabled on backend
 
-## 📝 License
+## License
 
 MIT
 
-## 🙏 Credits
+## Credits
 
 - **HeadTTS** - TTS engine by Mika Suominen
 - **TalkingHead** - 3D avatar library

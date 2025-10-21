@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# 🚀 AI Companion - Development Startup Script
+# AI Companion - Development Startup Script
 # This script starts both the frontend and avatar engine servers
 
-echo "🚀 Starting AI Companion Development Servers..."
+echo "Starting AI Companion Development Servers..."
 echo ""
 
 # Colors for output
@@ -18,22 +18,22 @@ PROJECT_ROOT="$(dirname "$SCRIPT_DIR")"
 
 # Check if Python is installed
 if ! command -v python3 &> /dev/null; then
-    echo -e "${YELLOW}⚠️  Python 3 is not installed. Please install Python 3.7+${NC}"
+    echo -e "${YELLOW}Python 3 is not installed. Please install Python 3.7+${NC}"
     exit 1
 fi
 
 # Check if Node.js is installed
 if ! command -v node &> /dev/null; then
-    echo -e "${YELLOW}⚠️  Node.js is not installed. Please install Node.js 18+${NC}"
+    echo -e "${YELLOW}Node.js is not installed. Please install Node.js 18+${NC}"
     exit 1
 fi
 
 # Check if npm dependencies are installed
 if [ ! -d "$PROJECT_ROOT/frontend/node_modules" ]; then
-    echo -e "${YELLOW}📦 Installing frontend dependencies...${NC}"
+    echo -e "${YELLOW}Installing frontend dependencies...${NC}"
     cd "$PROJECT_ROOT/frontend" && npm install
     if [ $? -ne 0 ]; then
-        echo -e "${YELLOW}⚠️  Failed to install dependencies${NC}"
+        echo -e "${YELLOW}Failed to install dependencies${NC}"
         exit 1
     fi
 fi
@@ -41,7 +41,7 @@ fi
 # Function to cleanup on exit
 cleanup() {
     echo ""
-    echo -e "${YELLOW}🛑 Stopping servers...${NC}"
+    echo -e "${YELLOW}Stopping servers...${NC}"
     kill $AVATAR_PID $FRONTEND_PID 2>/dev/null
     exit 0
 }
@@ -49,7 +49,7 @@ cleanup() {
 trap cleanup SIGINT SIGTERM
 
 # Start Avatar Engine (Python HTTP Server)
-echo -e "${BLUE}🎭 Starting Avatar Engine on http://localhost:8080${NC}"
+echo -e "${BLUE}Starting Avatar Engine on http://localhost:8080${NC}"
 cd "$PROJECT_ROOT/avatar-engine"
 python3 -m http.server 8080 > /dev/null 2>&1 &
 AVATAR_PID=$!
@@ -58,7 +58,7 @@ AVATAR_PID=$!
 sleep 2
 
 # Start Frontend (Vite Dev Server)
-echo -e "${BLUE}💻 Starting Frontend on http://localhost:3000${NC}"
+echo -e "${BLUE}Starting Frontend on http://localhost:3000${NC}"
 cd "$PROJECT_ROOT/frontend"
 npm run dev &
 FRONTEND_PID=$!
@@ -67,15 +67,15 @@ FRONTEND_PID=$!
 sleep 3
 
 echo ""
-echo -e "${GREEN}✅ Both servers are running!${NC}"
+echo -e "${GREEN}Both servers are running!${NC}"
 echo ""
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
-echo -e "  ${GREEN}🌐 Open your browser:${NC}"
+echo -e "  ${GREEN}Open your browser:${NC}"
 echo -e "     ${BLUE}http://localhost:3000${NC}"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 echo ""
-echo -e "  Avatar Engine: ${GREEN}✓${NC} Port 8080"
-echo -e "  Frontend:      ${GREEN}✓${NC} Port 3000"
+echo -e "  Avatar Engine: ${GREEN} Port 8080"
+echo -e "  Frontend:      ${GREEN}Port 3000"
 echo ""
 echo -e "${YELLOW}Press Ctrl+C to stop both servers${NC}"
 echo ""

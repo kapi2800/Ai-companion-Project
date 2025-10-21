@@ -388,18 +388,18 @@ For issues and questions:
 - Added comprehensive documentation and automation scripts
 - Production-ready deployment configuration
 
-## 🚀 Features
+## Features
 
-- ✅ **AI Chat Interface** - Clean, modern chat UI with conversation history
-- ✅ **Gemini API Integration** - Powered by Google's Gemini AI
-- ✅ **3D Speaking Avatar** - Realistic Julia avatar with lip-sync
-- ✅ **Automatic Speech** - Avatar speaks AI responses automatically
-- ✅ **Cross-Origin Communication** - Secure postMessage API
-- ✅ **Dark/Light Theme** - Theme switching support
-- ✅ **Responsive Design** - Works on all screen sizes
-- ✅ **Production Ready** - Optimized and lightweight
+- **AI Chat Interface** - Clean, modern chat UI with conversation history
+- **Gemini API Integration** - Powered by Google's Gemini AI
+- **3D Speaking Avatar** - Realistic Julia avatar with lip-sync
+- **Automatic Speech** - Avatar speaks AI responses automatically
+- **Cross-Origin Communication** - Secure postMessage API
+- **Dark/Light Theme** - Theme switching support
+- **Responsive Design** - Works on all screen sizes
+- **Production Ready** - Optimized and lightweight
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 
@@ -416,7 +416,7 @@ For issues and questions:
 - **Voice**: af_bella (female voice)
 - **Language**: English (en-us)
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 
@@ -443,7 +443,7 @@ For issues and questions:
    - Copy `.env.example` to `.env`
    - Add your Gemini API endpoint if different
 
-## 🚀 Running the Application
+## Running the Application
 
 You need to run **two servers** simultaneously:
 
@@ -465,7 +465,7 @@ npm run dev
 
 Open your browser and visit: **http://localhost:3000**
 
-## 🎯 How It Works
+## How It Works
 
 ```
 ┌─────────────────────────────────────────┐
@@ -498,9 +498,9 @@ Open your browser and visit: **http://localhost:3000**
 2. AI generates response → HeadTTSBridge
 3. Bridge sends postMessage → Avatar iframe
 4. Avatar processes text → Speech + Lip-sync
-5. Julia speaks the response! 🎉
+5. Julia speaks the response!
 
-## 📖 Documentation
+## Documentation
 
 - **Frontend Docs**: `frontend/docs/`
 
@@ -510,7 +510,7 @@ Open your browser and visit: **http://localhost:3000**
 - **Avatar Engine Docs**: `docs/`
   - `OPTIMIZATION.md` - HeadTTS optimization guide
 
-## 🔧 Configuration
+## Configuration
 
 ### Frontend Configuration
 
@@ -533,7 +533,7 @@ const persons = {
 };
 ```
 
-## 🎨 Customization
+## Customization
 
 ### Change Avatar
 
@@ -551,7 +551,7 @@ const persons = {
 2. Add language module to `avatar-engine/modules/`
 3. Update `setup.language` in configuration
 
-## 🚀 Production Deployment
+## Production Deployment
 
 ### Build Frontend
 
@@ -576,15 +576,15 @@ src = "http://localhost:8080/"; // Development
 src = "https://your-domain.com/avatar-engine/"; // Production
 ```
 
-## 📊 Performance
+## Performance
 
 - **Frontend**: ~48KB source code (minified)
 - **Avatar Engine**: ~8MB total (avatar + voice + modules)
 - **Initial Load**: 2-3 seconds
 - **First Response**: 3-4 seconds (audio initialization)
-- **Subsequent Responses**: <1 second ⚡
+- **Subsequent Responses**: <1 second
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Port Already in Use
 
@@ -608,7 +608,7 @@ lsof -ti:3000 | xargs kill -9
 - Verify iframe URL is correct
 - Check browser console for CORS errors
 
-## 📝 License
+## License
 
 This project combines multiple components:
 
@@ -616,7 +616,7 @@ This project combines multiple components:
 - TalkingHead: MIT License
 - React: MIT License
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -624,7 +624,7 @@ This project combines multiple components:
 4. Test thoroughly
 5. Submit a pull request
 
-## 📧 Support
+## Support
 
 For issues and questions:
 
@@ -632,7 +632,7 @@ For issues and questions:
 - Review troubleshooting section above
 - Check browser console for errors
 
-## 🎉 Credits
+## Credits
 
 - **HeadTTS**: TTS engine with lip-sync
 - **TalkingHead**: 3D avatar library by met4citizen
@@ -641,4 +641,4 @@ For issues and questions:
 
 ---
 
-**Made with ❤️ using React + HeadTTS**
+**Made with love using React + HeadTTS**

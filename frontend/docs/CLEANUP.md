@@ -1,6 +1,6 @@
-# 🧹 Companion-HeadTTS Cleanup Summary
+# Companion-HeadTTS Cleanup Summary
 
-## ✅ Files Removed
+## Files Removed
 
 ### 1. Unused Public Assets (Old React Three Fiber)
 **Removed directories:**
@@ -45,7 +45,7 @@
 
 **Reason:** Development documentation, not needed in production. (Kept README.md)
 
-## 📊 Final Structure
+## Final Structure
 
 ```
 companion-headtts/
@@ -72,28 +72,28 @@ companion-headtts/
     ├── contexts/
     │   └── ThemeContext.jsx
     └── services/
-        └── HeadTTSBridge.js ✅ (Only service needed)
+        └── HeadTTSBridge.js (Only service needed)
 ```
 
 **Total src/ size: 48KB** (very lightweight!)
 
-## ✅ What's Still Working
+## What's Still Working
 
 ### Core Functionality:
-- ✅ **React App** - Vite + React 18
-- ✅ **Chat Interface** - ChatSection and Sidebar components
-- ✅ **Gemini API** - API integration for AI responses
-- ✅ **HeadTTS iframe** - Embedded at http://localhost:8080/
-- ✅ **HeadTTSBridge** - postMessage communication
-- ✅ **Auto Speech** - Automatic avatar speaking
-- ✅ **Theme Context** - Dark/Light theme support
+- **React App** - Vite + React 18
+- **Chat Interface** - ChatSection and Sidebar components
+- **Gemini API** - API integration for AI responses
+- **HeadTTS iframe** - Embedded at http://localhost:8080/
+- **HeadTTSBridge** - postMessage communication
+- **Auto Speech** - Automatic avatar speaking
+- **Theme Context** - Dark/Light theme support
 
 ### Dependencies Kept:
 - React & React-DOM
 - Vite (dev server)
 - All node_modules for build/dev
 
-## 🎯 Benefits
+## Benefits
 
 ### 1. Cleaner Codebase
 - No unused assets
@@ -116,7 +116,7 @@ companion-headtts/
 - **Avatar Engine (HeadTTS)**: Standalone TTS + 3D avatar
 - **Communication**: postMessage API (cross-origin safe)
 
-## 🚀 How It Works Now
+## How It Works Now
 
 ```
 ┌─────────────────────────────────────┐
@@ -142,15 +142,15 @@ companion-headtts/
 1. User types message → Gemini API
 2. AI response → HeadTTSBridge.speak(text)
 3. postMessage → HeadTTS iframe
-4. Julia avatar speaks! 🎉
+4. Julia avatar speaks!
 
-## ✨ Production Ready
+## Production Ready
 
 The companion-headtts project is now:
-- ✅ **Clean** - No unused files
-- ✅ **Lightweight** - Minimal footprint
-- ✅ **Focused** - Only what's needed
-- ✅ **Maintainable** - Clear architecture
-- ✅ **Working** - All functionality intact
+- **Clean** - No unused files
+- **Lightweight** - Minimal footprint
+- **Focused** - Only what's needed
+- **Maintainable** - Clear architecture
+- **Working** - All functionality intact
 
-**No files lost, no functionality broken!** 🎯
+**No files lost, no functionality broken!**
