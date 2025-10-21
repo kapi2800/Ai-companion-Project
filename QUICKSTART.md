@@ -1,8 +1,8 @@
-# 🚀 Quick Start Guide
+# Quick Start Guide
 
 Get the AI Companion up and running in 3 simple steps!
 
-## ⚡ Fast Setup (2 minutes)
+## Fast Setup (2 minutes)
 
 ### Step 1: Install Dependencies
 
@@ -22,11 +22,11 @@ npm install
 
 Visit: **http://localhost:3000**
 
-That's it! 🎉
+That's it!
 
 ---
 
-## 📖 Manual Setup (Alternative)
+## Manual Setup (Alternative)
 
 If you prefer to start servers manually:
 
@@ -46,16 +46,16 @@ npm run dev
 
 ---
 
-## 🎮 Using the Application
+## Using the Application
 
 1. **Wait 3 seconds** for audio initialization
 2. **Type a message** in the chat input
 3. **Press Enter** or click Send
-4. **Watch Julia** speak the AI response! 🎭
+4. **Watch Julia** speak the AI response!
 
 ---
 
-## 🛑 Stopping Servers
+## Stopping Servers
 
 ### Using Script
 
@@ -69,7 +69,7 @@ Press `Ctrl+C` in both terminal windows
 
 ---
 
-## ✅ Verification Checklist
+## Verification Checklist
 
 Before starting, ensure:
 
@@ -80,7 +80,7 @@ Before starting, ensure:
 
 ---
 
-## 🐛 Common Issues
+## Common Issues
 
 ### Port Already in Use
 
@@ -107,7 +107,7 @@ npm install
 
 ---
 
-## 📊 System Requirements
+## System Requirements
 
 - **RAM**: 4GB minimum, 8GB recommended
 - **Storage**: 600MB for project
@@ -116,7 +116,7 @@ npm install
 
 ---
 
-## 🎯 Next Steps
+## Next Steps
 
 After successful setup:
 
@@ -127,4 +127,4 @@ After successful setup:
 
 ---
 
-**Happy coding! 🚀**
+**Happy coding!**
